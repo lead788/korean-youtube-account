@@ -1,6 +1,6 @@
 {
   "name": "korean-youtube-account",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "유튜브 채널 아이디·핸들·URL로 계정 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial YouTube channel account lookup by channel ID, handle or URL. | getYoutubeAccount() | APICK REST API client",
   "keywords": [
     "korean",
